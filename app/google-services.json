@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "126519658616",
+    "firebase_url": "https://speechrecognitionapp1-default-rtdb.firebaseio.com",
+    "project_id": "speechrecognitionapp1",
+    "storage_bucket": "speechrecognitionapp1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126519658616:android:9b7d6b516b874838d6c58d",
+        "android_client_info": {
+          "package_name": "com.example.speechrecognitionapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlcoK2pbRXJR01bI4WOQzuKUjZZvd1Ycs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -17,6 +17,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.SpeechRecognitionApp"
         tools:targetApi="31">
+        <profileable android:shell="true" />
         <service
             android:name=".AudioRecordingService"
             android:enabled="true"
